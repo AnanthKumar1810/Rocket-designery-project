@@ -1,5 +1,9 @@
 # FDIR Pipeline — Fault Detection, Isolation & Recovery for a Liquid Rocket Engine
 
+## Review the project
+
+Start with the [simulation documentation](DOCUMENTATION.md) for the study’s scope and assumptions. Review the documented difference between a model prediction and a final simulated state before interpreting the results. The project uses synthetic inputs.
+
 A 4-layer, 13-sensor Fault Detection, Isolation, and Recovery (FDIR) system for
 monitoring a liquid rocket engine from startup through steady-state burn, and
 deciding — deterministically — whether to **GO** or **ABORT**.
